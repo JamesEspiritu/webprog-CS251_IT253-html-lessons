@@ -1,8 +1,28 @@
 body {
-    background-color: blue;
+  background-color: #faf8f5;
+  color: #292524;
 }
 
 h1 {
-    color: aqua;
-    margin-left: 20px;
+  color: #1e3a8a;
+  margin-left: 0;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+}
+
+a: hover {
+  text-decoration: underline;
+}
+
+.profile-section {
+  background-color: #ffffff;
+  border-left: 4px solid #1e3a8a;
+}
+
+th {
+  background-color: #dbeafe;
+  color: #1e3a8a;
 }
