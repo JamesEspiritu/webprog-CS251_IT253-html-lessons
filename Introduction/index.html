@@ -2,44 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <link rel="stylesheet" href="css/mystyle.css">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Personal Profile Web Page of James Archer P. Espiritu for WEBPROG IT253">
   <title>WEBPROG IT253 - Personal Profile</title>
-  <style>
-    body {
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-      max-width: 850px;
-      margin: 24px auto;
-      padding: 0 16px;
-      background-color: #FAF9F6;
-    }
-    .profile-section {
-      margin-bottom: 24px;
-      padding: 12px 16px;
-      border-left: 3px solid #333;
-    }
-    .section-title {
-      font-weight: bold;
-      font-size: 1.15em;
-    }
-    .highlight {
-      font-weight: bold;
-    }
-    table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 8px;
-    }
-    th, td {
-      border: 1px solid #666;
-      padding: 8px 12px;
-      text-align: left;
-    }
-    th {
-      background-color: #f2f2f2;
-    }
-  </style>
 </head>
 <body>
 
@@ -47,7 +13,8 @@
     <h1>Personal Profile Web Page of James Archer P. Espiritu</h1>
     <nav id="quick-nav" aria-label="Profile sections">
       <a href="#about-me">About Me</a> |
-      <a href="#education">Education &amp; Achievements</a> |
+      <a href="#education">Academic Background</a> |
+      <a href="#achievements">Achievements</a> |
       <a href="#it-experience">IT Experience</a> |
       <a href="#hobbies">Hobbies &amp; Interests</a> |
       <a href="#goals">Goals / Dream</a> |
@@ -57,25 +24,19 @@
 
   <div id="about-me" class="profile-section">
     <h2 class="section-title">About Me</h2>
-    <p>Hello, my name is <span class="highlight">James Espiritu</span>.</p>
-    <p id="course-info">My Course is <span class="highlight">BSIT</span>.</p>
+    <p><strong>Name:</strong> <span class="highlight">James Archer P. Espiritu</span></p>
+    <p id="course-info"><strong>Course:</strong> <span class="highlight">BSIT</span></p>
+    <p>Hello, my name is James Espiritu. I am currently taking BSIT at Asia Pacific College.</p>
+    <p>I enjoy learning many different kinds of new technologies, especially in the hardware and network space. I spend my free time tinkering with broken computers and configuring network devices.</p>
   </div>
 
   <div id="education" class="profile-section">
-    <h2 class="section-title">Education / Achievements</h2>
-    <ul id="education-list">
-      <li class="edu-item">Graduated High School from Elizabeth Seton School</li>
-      <li class="edu-item">Graduated SHS from Mapúa University Makati</li>
-      <li class="edu-item">President of Samahan Ng Filipino Makati</li>
-      <li class="edu-item">Currently enrolled in Asia Pacific College</li>
-    </ul>
-
+    <h2 class="section-title">Academic Background</h2>
     <table id="education-table">
-      <caption>Academic Background Summary</caption>
       <thead>
         <tr>
-          <th scope="col">Level / Role</th>
-          <th scope="col">Institution / Organization</th>
+          <th scope="col">Level</th>
+          <th scope="col">Institution</th>
         </tr>
       </thead>
       <tbody>
@@ -85,43 +46,77 @@
         </tr>
         <tr>
           <td>Senior High School</td>
-          <td>Mapúa University Makati</td>
+          <td>Mapúa University</td>
         </tr>
         <tr>
-          <td>Student Leadership</td>
-          <td>Samahan Ng Filipino Makati (President)</td>
-        </tr>
-        <tr>
-          <td>College (Current)</td>
-          <td>Asia Pacific College</td>
+          <td>College</td>
+          <td>Mapúa University &amp; Asia Pacific College</td>
         </tr>
       </tbody>
     </table>
   </div>
 
+  <div id="achievements" class="profile-section">
+    <h2 class="section-title">Achievements</h2>
+    <ul id="achievements-list">
+      <li class="edu-item">President of Samahan Ng Filipino at Mapúa University Makati</li>
+      <li class="edu-item">Ranking Top 1 Organization at Mapúa University</li>
+    </ul>
+  </div>
+
   <div id="it-experience" class="profile-section">
     <h2 class="section-title">IT Experience</h2>
-    <p>Tinkered with and repaired laptops, computers, mobile devices, and peripherals.</p>
+    <ul id="experience-list">
+      <li class="exp-item">Deployed NAS solutions for a family member</li>
+      <li class="exp-item">Repaired computers, laptops, and embedded devices</li>
+      <li class="exp-item">Developed GearDesk in OutSystems</li>
+      <li class="exp-item">Tinkered with Linux, Azure, and other networking platforms</li>
+    </ul>
   </div>
 
   <div id="hobbies" class="profile-section">
     <h2 class="section-title">Hobbies &amp; Interests</h2>
-    <p>My hobbies are computer games, anime, manga, and tinkering with electronics.</p>
-    <ol id="hobby-highlights">
-      <li class="hobby-item">Computer games</li>
-      <li class="hobby-item">Anime and manga</li>
-      <li class="hobby-item">Tinkering with electronics</li>
-    </ol>
+    <ul id="hobby-highlights">
+      <li class="hobby-item">Hardware &amp; PC Modding</li>
+      <li class="hobby-item">Homelab &amp; Self-Hosting</li>
+      <li class="hobby-item">Video Games</li>
+      <li class="hobby-item">Anime &amp; Manga</li>
+    </ul>
   </div>
 
   <div id="goals" class="profile-section">
     <h2 class="section-title">Goals In Life / Dream</h2>
-    <p>To be able to work in different fields of technology and gain further skills.</p>
+    <p>To be able to work in different fields of technology and gain further skills to live a stable life.</p>
   </div>
 
   <div id="gallery" class="profile-section">
     <h2 class="section-title">Picture Gallery</h2>
-    <img id="gallery-cat-img" class="gallery-photo" src="20260801_204250.jpg" alt="Black and white cat wearing a white sheep hat" width="500">
+    <div class="gallery-grid">
+      <figure class="gallery-item">
+        <img class="gallery-photo" src="../Images/MyPC.jpg" alt="My custom desktop PC and dual monitor setup">
+        <figcaption>My custom desktop PC and dual monitor setup</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img class="gallery-photo" src="../Images/MyGF.jpg" alt="My girlfriend">
+        <figcaption>My girlfriend</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img class="gallery-photo" src="../Images/RestoredPC1.jpg" alt="Restored Desktop PC with monitor">
+        <figcaption>Restored Desktop PC with monitor</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img class="gallery-photo" src="../Images/MyCatPinky.jpg" alt="Pinky Da Cat">
+        <figcaption>Pinky Da Cat</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img class="gallery-photo" src="../Images/RestoredPC2.jpg" alt="Restored desktop Tower PC">
+        <figcaption>Restored desktop Tower PC</figcaption>
+      </figure>
+      <figure class="gallery-item">
+        <img class="gallery-photo" src="../Images/RestoredIMAC.jpg" alt="Restored Apple iMac Desktop computer">
+        <figcaption>Restored Apple iMac Desktop computer</figcaption>
+      </figure>
+    </div>
     <p><a href="#page-header">Back to top</a></p>
   </div>
 
